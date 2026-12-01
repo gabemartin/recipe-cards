@@ -1,0 +1,228 @@
+{
+  "title": "Copycat Honey-Baked Ham",
+  "imagePrompt": "A whole spiral-sliced ham with its thin slices fanning slightly apart, the outside lacquered in a glossy, deep amber-to-mahogany sugar crust that has bubbled and caramelized, darkest and almost blistered at the edges of each slice. Flecks of cinnamon and spice show through the crackly coating, and a sticky, reddish-brown glaze drips down into the seams between slices and pools at the base. Where slices part, the interior is a moist, rosy-pink cured ham with a thin rim of caramelized sugar.",
+  "subtitle": "Spiral ham warmed low and slow under foil, then built up with three rounds of spiced sugar under the broiler for a crackly, glossy crust.",
+  "storageKey": "honey_baked_ham_checks_v1",
+  "chips": [
+    { "dot": true, "label": "Protein", "value": "1 spiral-sliced ham" },
+    {              "label": "Bake",    "value": "275°F · 8 min/lb" },
+    {              "label": "Crust",   "value": "3 × 2-min broils" },
+    {              "label": "Occasion", "value": "Holidays" }
+  ],
+  "ingredients": {
+    "heading": "Ingredients",
+    "note": "Too sweet? You can halve all the sugar. Spices stay the same.",
+    "items": [
+      "<strong>1 spiral-sliced ham</strong> (fully cooked; the source used 11 lb)",
+      "<strong>1 cup pineapple juice</strong>",
+      "<strong>4 tbsp butter</strong>, melted",
+      "<strong>4 tbsp hot honey</strong> (Mike's Hot Honey)",
+      "<strong>1½ cups granulated sugar</strong>",
+      "<strong>3 cups dark brown sugar</strong>",
+      "<strong>1½ tsp seasoned salt</strong> (Lawry's)",
+      "<strong>1½ tsp garlic powder</strong>",
+      "<strong>1 tbsp cinnamon</strong>",
+      "<strong>1½ tsp nutmeg</strong>",
+      "<strong>1½ tsp ground cloves</strong>",
+      "<strong>1½ tsp ground ginger</strong>",
+      "<strong>1½ tsp sweet paprika</strong>",
+      "<strong>1 tsp allspice</strong>",
+      "<strong>2 tbsp Dijon mustard</strong>",
+      "<strong>1 tbsp apple cider vinegar</strong>",
+      "<strong>1 tbsp soy sauce</strong>"
+    ],
+    "callout": "<strong>The crust is three layers:</strong> pat on ⅓ of the sugar mix and broil, repeat, then simmer the last ⅓ with drippings into a glaze, brush on, and broil once more.",
+    "shoppingList": [
+      { "item": "Spiral-sliced ham (8–11 lb)", "substitutes": ["Bone-in half ham", "Boneless ham"] },
+      { "item": "Pineapple juice (1 cup)", "substitutes": ["Apple juice", "Orange juice"] },
+      { "item": "Butter" },
+      { "item": "Hot honey", "substitutes": ["Honey + pinch of red pepper flakes", "Plain honey"] },
+      { "item": "Granulated sugar (1½ cups)" },
+      { "item": "Dark brown sugar (3 cups)", "substitutes": ["Light brown sugar"] },
+      { "item": "Seasoned salt", "substitutes": ["Kosher salt + pinch of onion powder"] },
+      { "item": "Garlic powder" },
+      { "item": "Cinnamon, nutmeg, cloves, ginger, allspice", "substitutes": ["Pumpkin pie spice for the nutmeg/ginger/allspice"] },
+      { "item": "Sweet paprika", "substitutes": ["Smoked paprika"] },
+      { "item": "Dijon mustard", "substitutes": ["Spicy brown mustard"] },
+      { "item": "Apple cider vinegar", "substitutes": ["White wine vinegar"] },
+      { "item": "Soy sauce", "substitutes": ["Tamari", "Worcestershire"] }
+    ]
+  },
+  "slides": [
+    {
+      "kicker": "Overview",
+      "title": "What You're Making",
+      "body": [
+        {
+          "type": "p",
+          "html": "A store-bought spiral ham gets warmed through gently under foil, then built into a <strong>honey-baked-style crust</strong>: two rounds of spiced sugar patted on and broiled, then a sticky drippings glaze broiled on top."
+        },
+        { "type": "spacer" },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mise en place</strong> — mix the spiced sugar and split into 3 bowls, melt butter + honey, measure the glaze liquids, set up rack and pan",
+            "<strong>Bake covered</strong> at 275°F, 8 min per lb, with pineapple juice in the pan",
+            "<strong>Sugar layer 1</strong>, broil 2 min",
+            "<strong>Sugar layer 2</strong>, broil 2 min",
+            "<strong>Simmer the glaze</strong> from drippings + last third of sugar",
+            "<strong>Glaze and broil</strong> a final 2 min"
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Don't walk away from the broiler.</strong> This much sugar goes from caramelized to burnt in under a minute. Watch through the door every time."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 1",
+      "title": "Mise en Place",
+      "checkboxLabel": "Sugar mix split, butter-honey ready, pan set up",
+      "measurements": [
+        { "item": "Granulated sugar", "qty": "1½ cups" },
+        { "item": "Dark brown sugar", "qty": "3 cups" },
+        { "item": "Seasoned salt", "qty": "1½ tsp" },
+        { "item": "Garlic powder", "qty": "1½ tsp" },
+        { "item": "Cinnamon", "qty": "1 tbsp" },
+        { "item": "Nutmeg, cloves, ginger, paprika", "qty": "1½ tsp each" },
+        { "item": "Allspice", "qty": "1 tsp" },
+        { "item": "Butter + hot honey", "qty": "4 tbsp + 4 tbsp" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Pull the ham from the fridge, unwrap, and <strong>weigh it</strong> (check the label) so you can time the bake.",
+            "Whisk <strong>both sugars + all the spices</strong> together, breaking up brown-sugar lumps. Split <strong>evenly into 3 bowls</strong>.",
+            "Melt the <strong>butter</strong> and stir in the <strong>hot honey</strong>.",
+            "Measure the glaze liquids into one cup: <strong>Dijon, cider vinegar, soy sauce</strong>.",
+            "Set a <strong>roasting rack in a roasting pan</strong>. Have foil, a pastry brush, a small saucepan, and a heatproof measuring cup ready.",
+            "Preheat the oven to <strong>275°F</strong> with a rack positioned so the ham will sit several inches below the broiler later."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Halving the sugar?</strong> Use ¾ cup granulated + 1½ cups brown and keep the spices the same."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Bake Low + Covered",
+      "checkboxLabel": "Ham brushed, covered, and baked",
+      "measurements": [
+        { "item": "Pineapple juice", "qty": "1 cup, in the pan" },
+        { "item": "Butter + hot honey", "qty": "all of it" },
+        { "item": "Time", "qty": "8 min per lb (11 lb ≈ 1½ hr)" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Set the ham <strong>flat side down</strong> on the rack.",
+            "<strong>Brush all over</strong> with the butter-honey, working some between the slices.",
+            "Pour <strong>1 cup pineapple juice</strong> into the bottom of the pan.",
+            "<strong>Cover tightly with foil</strong> and bake at <strong>275°F</strong> for <strong>8 min per lb</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Doneness:</strong> the ham is already cooked, you're just warming it. Aim for <strong>140°F</strong> in the thickest part, away from the bone. If it's still cool in the center, give it more time covered."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 3",
+      "title": "Sugar Layer 1",
+      "checkboxLabel": "First third patted on and broiled",
+      "measurements": [
+        { "item": "Sugar mixture", "qty": "Bowl 1 (⅓)" },
+        { "item": "Broil", "qty": "High, 2 min, uncovered" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Remove the ham, take off the foil, and switch the oven to <strong>broil on high</strong>.",
+            "<strong>Pat bowl 1</strong> of the sugar mixture all over the ham, pressing it <strong>into the crevices</strong> between slices.",
+            "Broil <strong>uncovered, 2 min</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "The sugar sticks best to the moist surface right out of the oven, so work quickly."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 4",
+      "title": "Sugar Layer 2",
+      "checkboxLabel": "Second third patted on and broiled",
+      "measurements": [
+        { "item": "Sugar mixture", "qty": "Bowl 2 (⅓)" },
+        { "item": "Broil", "qty": "High, 2 min" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Pull the ham out and <strong>pat bowl 2</strong> evenly over it.",
+            "Broil on high again, <strong>2 min</strong>.",
+            "Remove and <strong>pour off 1 cup of drippings</strong> from the pan into a heatproof cup."
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Step 5",
+      "title": "Simmer the Glaze",
+      "checkboxLabel": "Glaze boiled and off the heat",
+      "measurements": [
+        { "item": "Ham drippings", "qty": "1 cup" },
+        { "item": "Sugar mixture", "qty": "Bowl 3 (⅓)" },
+        { "item": "Dijon mustard", "qty": "2 tbsp" },
+        { "item": "Apple cider vinegar", "qty": "1 tbsp" },
+        { "item": "Soy sauce", "qty": "1 tbsp" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "In a small saucepan combine the <strong>drippings, bowl 3, Dijon, vinegar, and soy sauce</strong>.",
+            "Stir over medium heat until the sugar dissolves and it <strong>comes to a boil</strong>.",
+            "<strong>Remove from the heat</strong> right away."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Short on drippings?</strong> Top up to 1 cup with more pineapple juice or water."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 6",
+      "title": "Glaze + Final Broil",
+      "checkboxLabel": "Glazed, broiled, and served",
+      "measurements": [
+        { "item": "Glaze", "qty": "Brush on generously" },
+        { "item": "Broil", "qty": "High, 2 min" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Brush the glaze</strong> all over the ham and between the slices.",
+            "Broil on high <strong>2 min</strong>, until bubbling and lacquered.",
+            "Rest <strong>10 min</strong>, then cut along the bone to release the spiral slices.",
+            "Serve the leftover glaze on the side."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Burning on top, pale on the sides?</strong> Drop the oven rack a notch. The top of a tall ham sits very close to the broiler."
+        }
+      ]
+    }
+  ]
+}
