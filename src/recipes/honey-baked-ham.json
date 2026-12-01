@@ -2,12 +2,26 @@
   "title": "Copycat Honey-Baked Ham",
   "imagePrompt": "A whole spiral-sliced ham with its thin slices fanning slightly apart, the outside lacquered in a glossy, deep amber-to-mahogany sugar crust that has bubbled and caramelized, darkest and almost blistered at the edges of each slice. Flecks of cinnamon and spice show through the crackly coating, and a sticky, reddish-brown glaze drips down into the seams between slices and pools at the base. Where slices part, the interior is a moist, rosy-pink cured ham with a thin rim of caramelized sugar.",
   "subtitle": "Spiral ham warmed low and slow under foil, then built up with three rounds of spiced sugar under the broiler for a crackly, glossy crust.",
+  "image": "https://chatgpt.com/backend-api/estuary/public_content/enc/eyJpZCI6Im1fNmIwZTI2YThlZTNjODE5MWIzMzU0MTdhYjdmMWQyYjQ6c2VkaW1lbnQ6Ly8wZjk2Yzg5MTI0NjdjZTEjZmlsZV8wMDAwMDAwMGM5ZDg4MWY2YTFlMDI2YmFkYzUyN2I3YiN1bmZ1cmwiLCJnaXptb19pZCI6bnVsbCwid2lkIjpudWxsLCJvaWQiOm51bGwsInNpZCI6bnVsbCwiY3MiOm51bGwsImZuIjpudWxsLCJjZCI6bnVsbCwidHMiOiIyMDc4OCIsInAiOiJweWkiLCJjaWQiOiIxIiwic2lnIjoiMGJkZDgzODQ1M2JjZGJjOTM5YTIyYTdlNzZmMWQ1MzdlY2ZkMjMxY2RhOTZlNzNiNDM3NzJkM2JhMTg2N2NkNiIsInYiOiIwIiwiY2RuIjpudWxsLCJjcCI6bnVsbCwibWEiOm51bGx9",
   "storageKey": "honey_baked_ham_checks_v1",
   "chips": [
-    { "dot": true, "label": "Protein", "value": "1 spiral-sliced ham" },
-    {              "label": "Bake",    "value": "275°F · 8 min/lb" },
-    {              "label": "Crust",   "value": "3 × 2-min broils" },
-    {              "label": "Occasion", "value": "Holidays" }
+    {
+      "dot": true,
+      "label": "Protein",
+      "value": "1 spiral-sliced ham"
+    },
+    {
+      "label": "Bake",
+      "value": "275°F · 8 min/lb"
+    },
+    {
+      "label": "Crust",
+      "value": "3 × 2-min broils"
+    },
+    {
+      "label": "Occasion",
+      "value": "Holidays"
+    }
   ],
   "ingredients": {
     "heading": "Ingredients",
@@ -33,19 +47,79 @@
     ],
     "callout": "<strong>The crust is three layers:</strong> pat on ⅓ of the sugar mix and broil, repeat, then simmer the last ⅓ with drippings into a glaze, brush on, and broil once more.",
     "shoppingList": [
-      { "item": "Spiral-sliced ham (8–11 lb)", "substitutes": ["Bone-in half ham", "Boneless ham"] },
-      { "item": "Pineapple juice (1 cup)", "substitutes": ["Apple juice", "Orange juice"] },
-      { "item": "Butter" },
-      { "item": "Hot honey", "substitutes": ["Honey + pinch of red pepper flakes", "Plain honey"] },
-      { "item": "Granulated sugar (1½ cups)" },
-      { "item": "Dark brown sugar (3 cups)", "substitutes": ["Light brown sugar"] },
-      { "item": "Seasoned salt", "substitutes": ["Kosher salt + pinch of onion powder"] },
-      { "item": "Garlic powder" },
-      { "item": "Cinnamon, nutmeg, cloves, ginger, allspice", "substitutes": ["Pumpkin pie spice for the nutmeg/ginger/allspice"] },
-      { "item": "Sweet paprika", "substitutes": ["Smoked paprika"] },
-      { "item": "Dijon mustard", "substitutes": ["Spicy brown mustard"] },
-      { "item": "Apple cider vinegar", "substitutes": ["White wine vinegar"] },
-      { "item": "Soy sauce", "substitutes": ["Tamari", "Worcestershire"] }
+      {
+        "item": "Spiral-sliced ham (8–11 lb)",
+        "substitutes": [
+          "Bone-in half ham",
+          "Boneless ham"
+        ]
+      },
+      {
+        "item": "Pineapple juice (1 cup)",
+        "substitutes": [
+          "Apple juice",
+          "Orange juice"
+        ]
+      },
+      {
+        "item": "Butter"
+      },
+      {
+        "item": "Hot honey",
+        "substitutes": [
+          "Honey + pinch of red pepper flakes",
+          "Plain honey"
+        ]
+      },
+      {
+        "item": "Granulated sugar (1½ cups)"
+      },
+      {
+        "item": "Dark brown sugar (3 cups)",
+        "substitutes": [
+          "Light brown sugar"
+        ]
+      },
+      {
+        "item": "Seasoned salt",
+        "substitutes": [
+          "Kosher salt + pinch of onion powder"
+        ]
+      },
+      {
+        "item": "Garlic powder"
+      },
+      {
+        "item": "Cinnamon, nutmeg, cloves, ginger, allspice",
+        "substitutes": [
+          "Pumpkin pie spice for the nutmeg/ginger/allspice"
+        ]
+      },
+      {
+        "item": "Sweet paprika",
+        "substitutes": [
+          "Smoked paprika"
+        ]
+      },
+      {
+        "item": "Dijon mustard",
+        "substitutes": [
+          "Spicy brown mustard"
+        ]
+      },
+      {
+        "item": "Apple cider vinegar",
+        "substitutes": [
+          "White wine vinegar"
+        ]
+      },
+      {
+        "item": "Soy sauce",
+        "substitutes": [
+          "Tamari",
+          "Worcestershire"
+        ]
+      }
     ]
   },
   "slides": [
@@ -57,7 +131,9 @@
           "type": "p",
           "html": "A store-bought spiral ham gets warmed through gently under foil, then built into a <strong>honey-baked-style crust</strong>: two rounds of spiced sugar patted on and broiled, then a sticky drippings glaze broiled on top."
         },
-        { "type": "spacer" },
+        {
+          "type": "spacer"
+        },
         {
           "type": "ul",
           "items": [
@@ -80,14 +156,38 @@
       "title": "Mise en Place",
       "checkboxLabel": "Sugar mix split, butter-honey ready, pan set up",
       "measurements": [
-        { "item": "Granulated sugar", "qty": "1½ cups" },
-        { "item": "Dark brown sugar", "qty": "3 cups" },
-        { "item": "Seasoned salt", "qty": "1½ tsp" },
-        { "item": "Garlic powder", "qty": "1½ tsp" },
-        { "item": "Cinnamon", "qty": "1 tbsp" },
-        { "item": "Nutmeg, cloves, ginger, paprika", "qty": "1½ tsp each" },
-        { "item": "Allspice", "qty": "1 tsp" },
-        { "item": "Butter + hot honey", "qty": "4 tbsp + 4 tbsp" }
+        {
+          "item": "Granulated sugar",
+          "qty": "1½ cups"
+        },
+        {
+          "item": "Dark brown sugar",
+          "qty": "3 cups"
+        },
+        {
+          "item": "Seasoned salt",
+          "qty": "1½ tsp"
+        },
+        {
+          "item": "Garlic powder",
+          "qty": "1½ tsp"
+        },
+        {
+          "item": "Cinnamon",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "Nutmeg, cloves, ginger, paprika",
+          "qty": "1½ tsp each"
+        },
+        {
+          "item": "Allspice",
+          "qty": "1 tsp"
+        },
+        {
+          "item": "Butter + hot honey",
+          "qty": "4 tbsp + 4 tbsp"
+        }
       ],
       "body": [
         {
@@ -112,9 +212,18 @@
       "title": "Bake Low + Covered",
       "checkboxLabel": "Ham brushed, covered, and baked",
       "measurements": [
-        { "item": "Pineapple juice", "qty": "1 cup, in the pan" },
-        { "item": "Butter + hot honey", "qty": "all of it" },
-        { "item": "Time", "qty": "8 min per lb (11 lb ≈ 1½ hr)" }
+        {
+          "item": "Pineapple juice",
+          "qty": "1 cup, in the pan"
+        },
+        {
+          "item": "Butter + hot honey",
+          "qty": "all of it"
+        },
+        {
+          "item": "Time",
+          "qty": "8 min per lb (11 lb ≈ 1½ hr)"
+        }
       ],
       "body": [
         {
@@ -137,8 +246,14 @@
       "title": "Sugar Layer 1",
       "checkboxLabel": "First third patted on and broiled",
       "measurements": [
-        { "item": "Sugar mixture", "qty": "Bowl 1 (⅓)" },
-        { "item": "Broil", "qty": "High, 2 min, uncovered" }
+        {
+          "item": "Sugar mixture",
+          "qty": "Bowl 1 (⅓)"
+        },
+        {
+          "item": "Broil",
+          "qty": "High, 2 min, uncovered"
+        }
       ],
       "body": [
         {
@@ -160,8 +275,14 @@
       "title": "Sugar Layer 2",
       "checkboxLabel": "Second third patted on and broiled",
       "measurements": [
-        { "item": "Sugar mixture", "qty": "Bowl 2 (⅓)" },
-        { "item": "Broil", "qty": "High, 2 min" }
+        {
+          "item": "Sugar mixture",
+          "qty": "Bowl 2 (⅓)"
+        },
+        {
+          "item": "Broil",
+          "qty": "High, 2 min"
+        }
       ],
       "body": [
         {
@@ -179,11 +300,26 @@
       "title": "Simmer the Glaze",
       "checkboxLabel": "Glaze boiled and off the heat",
       "measurements": [
-        { "item": "Ham drippings", "qty": "1 cup" },
-        { "item": "Sugar mixture", "qty": "Bowl 3 (⅓)" },
-        { "item": "Dijon mustard", "qty": "2 tbsp" },
-        { "item": "Apple cider vinegar", "qty": "1 tbsp" },
-        { "item": "Soy sauce", "qty": "1 tbsp" }
+        {
+          "item": "Ham drippings",
+          "qty": "1 cup"
+        },
+        {
+          "item": "Sugar mixture",
+          "qty": "Bowl 3 (⅓)"
+        },
+        {
+          "item": "Dijon mustard",
+          "qty": "2 tbsp"
+        },
+        {
+          "item": "Apple cider vinegar",
+          "qty": "1 tbsp"
+        },
+        {
+          "item": "Soy sauce",
+          "qty": "1 tbsp"
+        }
       ],
       "body": [
         {
@@ -205,8 +341,14 @@
       "title": "Glaze + Final Broil",
       "checkboxLabel": "Glazed, broiled, and served",
       "measurements": [
-        { "item": "Glaze", "qty": "Brush on generously" },
-        { "item": "Broil", "qty": "High, 2 min" }
+        {
+          "item": "Glaze",
+          "qty": "Brush on generously"
+        },
+        {
+          "item": "Broil",
+          "qty": "High, 2 min"
+        }
       ],
       "body": [
         {
