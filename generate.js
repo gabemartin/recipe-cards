@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync, readdirSync, mkdirSync, existsSync, statSync } from "fs";
 import { join, basename, dirname } from "path";
 import { fileURLToPath } from "url";
+import { execSync } from "child_process";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
@@ -113,17 +114,84 @@ header{
 .top-nav-actions{
   display:flex;
   align-items:center;
-  gap:8px;
+  gap:6px;
   flex-shrink:0;
+}
+.top-nav .btn{
+  box-shadow: none;
+  min-height: 40px;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 12px;
+}
+.top-nav .btn:focus-visible{
+  box-shadow: var(--focus);
+}
+.top-nav .btn:active{
+  transform: scale(.98);
 }
 #openIngredients{
   white-space: nowrap;
-  display:flex;
-  align-items:center;
-  gap:8px;
 }
-#copyImagePrompt{
+.prompt-menu{
+  position: relative;
+}
+.prompt-menu > summary{
+  list-style: none;
+  cursor: pointer;
+}
+.prompt-menu > summary::-webkit-details-marker{ display: none; }
+.prompt-menu-label{
   white-space: nowrap;
+}
+.prompt-menu-chevron{
+  width: 16px;
+  height: 16px;
+  opacity: .72;
+  transition: transform .15s ease;
+}
+.prompt-menu[open] .prompt-menu-chevron{
+  transform: rotate(180deg);
+}
+.prompt-menu-panel{
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 20;
+  min-width: 210px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--background-secondary);
+  box-shadow: var(--shadow-elevated);
+}
+.prompt-menu-item{
+  appearance: none;
+  display: block;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--foreground-primary);
+  padding: 10px 12px;
+  border-radius: 10px;
+  font: inherit;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.prompt-menu-item:hover{
+  background: var(--surface-muted);
+}
+.prompt-menu-item:focus-visible{
+  outline: none;
+  box-shadow: var(--focus);
+}
+.prompt-menu-item[data-copied="true"]{
+  color: var(--accent);
 }
 .topbar{
   padding: 14px 14px 12px;
@@ -158,7 +226,9 @@ header{
 a.btn{ text-decoration:none; color:inherit; }
 .btn-back{
   flex-shrink:0;
-  align-self:flex-start;
+  align-self: center;
+  width: 40px;
+  padding: 0;
 }
 
 .title{
@@ -188,21 +258,27 @@ a.btn{ text-decoration:none; color:inherit; }
 
 .chips{
   display:flex;
-  gap:8px;
-  flex-wrap:nowrap;
+  gap:0;
+  flex-wrap:wrap;
+  align-items:center;
 }
 
 .chip{
   display:inline-flex;
   align-items:center;
-  gap:8px;
-  border:1px solid var(--border);
-  background: var(--surface-muted);
-  border-radius: 999px;
-  padding: 8px 10px;
+  gap:6px;
+  padding: 0;
+  border: none;
+  background: transparent;
   font-size: var(--text-xs);
   color: var(--foreground-secondary);
   white-space:nowrap;
+}
+.chip + .chip::before{
+  content: "·";
+  margin: 0 8px;
+  color: var(--foreground-tertiary);
+  font-weight: 700;
 }
 
 .chip b{ color: var(--foreground-primary); font-weight: 800; }
@@ -370,8 +446,13 @@ main{
   display:flex;
   gap: 10px;
 }
-.overview-actions .btn{ flex:1; }
-.overview-actions .copy-prompt-btn{ width:auto; }
+.landing-actions{
+  display:flex;
+  gap: 10px;
+}
+.landing-actions .btn{
+  flex: 1;
+}
 .p{
   margin:0;
   color: var(--foreground-primary);
@@ -1241,6 +1322,7 @@ const HI_O =
   'xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"';
 const HI = {
   chevronLeft: `<svg class="icon" ${HI_O} aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" /></svg>`,
+  chevronDown: `<svg class="icon prompt-menu-chevron" ${HI_O} aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" /></svg>`,
   chevronRight: `<svg class="icon" ${HI_O} aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" /></svg>`,
   arrowsPointingOut: `<svg class="icon icon-expand" ${HI_O} aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>`,
   xMark: `<svg class="icon icon-close" ${HI_O} aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" /></svg>`,
@@ -1353,6 +1435,25 @@ function renderPromptButton({ label, kind, id = "", stepIndex = null, extraClass
   return `<button ${attrs.join(" ")}><span class="copy-prompt-label">${label}</span></button>`;
 }
 
+// Header prompt menu items — extend PROMPT_MENU_ITEMS for future copy targets.
+function renderPromptMenu(recipe) {
+  const items = [
+    ...(recipe.imagePrompt
+      ? [`<button class="prompt-menu-item" type="button" data-copy-prompt="image">Image prompt</button>`]
+      : []),
+    `<button class="prompt-menu-item" type="button" data-copy-prompt="recipe">Full recipe prompt</button>`
+  ];
+
+  return `<details class="prompt-menu" id="promptMenu">
+          <summary class="btn prompt-menu-trigger" aria-label="Copy prompts">
+            <span class="prompt-menu-label">Prompt</span>${HI.chevronDown}
+          </summary>
+          <div class="prompt-menu-panel" role="menu">
+            ${items.join("\n            ")}
+          </div>
+        </details>`;
+}
+
 function renderPrintStep(slide, index) {
   const body = slide.body.map(renderBodyBlock).join("\n          ");
   const measures = renderMeasurements(slide.measurements);
@@ -1444,10 +1545,18 @@ function renderSlide(slide, index) {
           </section>`.trimStart();
 }
 
-// ─── House photography style — embedded in every recipe card ──────────────────
+// ─── House image style — embedded in every recipe card ────────────────────────
 // Subject (recipe.imagePrompt) + this style block = the full image prompt.
 // Update this string to evolve the visual identity across all cards on next build.
-const IMAGE_STYLE = `Shot on a dark, weathered walnut or charcoal slate surface — deep grain, imperfect texture, no fill light or reflectors. Single-source natural light from the upper left, angled low to rake across surfaces and cast deep organic shadows. Overhead flat lay or slight ¾ overhead — choose whichever reveals the dish's best silhouette and texture. Props are earned, not decorative: one vintage knife or fork, a small sauce vessel if the dish has one, a sprig of the herb actually used in the recipe, coarse salt where salt was used. Color palette: deep jewel tones — charcoal, burgundy, forest green, ochre, dark gold. No bright whites, no clinical backgrounds. Food is styled honestly: genuine doneness, real pooling and drips, no tweezered perfect garnish. Shot at 85mm equivalent, f/2.0–f/2.8, tack-sharp on the hero element, natural depth falloff. Mood: moody editorial. Honest food, beautiful light.`;
+const IMAGE_STYLE = `Create a single cinematic food portrait, not a recipe card, not an infographic, with no visible text, captions, labels, logos, or typography. The dish is the hero, presented close to the viewer by a woman serving the food with both presence and warmth. She should naturally reflect the recipe's culinary origin and cultural setting through subtle, respectful choices in styling, environment, ingredients, tableware, and kitchen atmosphere — never costume-like, stereotyped, or caricatured. Her pose should feel realistic and functional: leaned slightly forward, making direct eye contact with the viewer, offering or presenting the dish as if inviting them to eat.
+
+The setting is a hot, humid kitchen with visible golden heat, steam, condensation, and lived-in texture. A standing oscillating fan is a constant part of the scene, placed near her body as she seeks relief from the heat while still serving the food. The fan should influence the image naturally: moving loose hair, shifting fabric, bending steam, and cooling her neck, waist, arm, or leg. The environment should feel intimate, domestic, and alive — a working kitchen, not a studio.
+
+Use moody editorial lighting: single-source natural light from the upper left, low and raking across surfaces, with deep organic shadows and no fill light or reflectors. The palette should be rich and recipe-driven: deep jewel tones, charcoal, burgundy, forest green, ochre, dark gold, warm browns, burnished highlights, and saturated food colors. Avoid bright clinical whites, sterile backgrounds, and overly clean styling.
+
+Render the image as a luxurious painterly photograph / old-master oil painting hybrid: tactile brushwork, warm golden-hour atmosphere, shallow depth of field, 85mm portrait feel, f/2.0–f/2.8, tack-sharp focus on the food and her face, natural falloff elsewhere. Food texture should receive the most visual attention: genuine doneness, char, melted fat, sauce pooling, juices, crumbs, steam, glossy drips, crisp edges, herbs, and imperfect handmade details. Props must be earned, not decorative: only include utensils, vessels, herbs, sauces, salt, ingredients, or side dishes that belong to the recipe.
+
+The dish should occupy the foreground and lower center of the frame, large and appetizing, with the presenter close behind it. Keep the food readable and specific: individual ingredients should be identifiable, portions generous but believable, plating honest rather than tweezer-perfect. The image should feel sensual, hospitable, handcrafted, and deeply appetizing — the first reaction should be “I want to eat that.”`;
 
 // ─── Main builder ─────────────────────────────────────────────────────────────
 
@@ -1518,27 +1627,11 @@ function buildHTML(recipe, slug, imageFile) {
     .map((_, i) => `"shop${i}"`);
   const recipeJson = JSON.stringify(recipe).replace(/</g, "\\u003c");
   const heroHtml = renderRecipeHero(recipe, slug, imageFile);
+  const promptMenuHtml = renderPromptMenu(recipe);
 
-  const overviewSlide = recipe.slides[0];
-  const overviewBody = overviewSlide.body.map(renderBodyBlock).join("\n        ");
-  const overviewMeasures = renderMeasurements(overviewSlide.measurements);
-  const overviewPromptButton = renderPromptButton({ label: "Copy Recipe Prompt", kind: "start", stepIndex: 0 });
-  const overviewCard = `      <article class="card">
-        <div class="cardhead">
-          <div>
-            <p class="kicker">${overviewSlide.kicker}</p>
-            <h2 class="h">${overviewSlide.title}</h2>
-          </div>
-        </div>
-        <div class="cardbody">
-        ${overviewBody}
-        ${overviewMeasures}
-          <div class="step-actions overview-actions">
-            <button class="btn primary" id="getStartedBtn" type="button">Get Started</button>
-            ${overviewPromptButton}
-          </div>
-        </div>
-      </article>`;
+  const landingActions = `      <div class="landing-actions">
+        <button class="btn primary" id="getStartedBtn" type="button">Get Started</button>
+      </div>`;
 
   return `<!doctype html>
 <html lang="en" data-theme="light">
@@ -1568,7 +1661,7 @@ function buildHTML(recipe, slug, imageFile) {
       <nav class="top-nav">
         <a class="btn btn-back" id="backToIndex" href="index.html" aria-label="Back to all recipes">${HI.chevronLeft}</a>
         <div class="top-nav-actions">
-          ${recipe.imagePrompt ? `<button class="btn" id="copyImagePrompt" type="button" aria-label="Copy image prompt">📷 Prompt</button>` : ""}
+          ${promptMenuHtml}
           <button class="btn primary" id="openIngredients" type="button" aria-label="Open ingredients">
             ${HI.queueList}<span>Ingredients</span>
           </button>
@@ -1595,18 +1688,10 @@ function buildHTML(recipe, slug, imageFile) {
 ${heroHtml}
 
     <main>
-${overviewCard}
+${landingActions}
     </main>
 
     <div class="bottombar safe-bot">
-      <div class="nav">
-        <button class="btn" id="prev" type="button" aria-label="Previous step">
-          ${HI.chevronLeft}<span>Prev</span>
-        </button>
-        <button class="btn primary" id="next" type="button" aria-label="Next step">
-          <span>Next</span>${HI.chevronRight}
-        </button>
-      </div>
       <div class="tabbar" role="tablist" aria-label="Pinned recipes">
         <button class="pin-toggle" type="button" aria-pressed="false" aria-label="Pin this recipe">
           ${HI.bookmarkOutline}
@@ -2237,7 +2322,9 @@ ${renderPrintRecipe(recipe)}
       document.documentElement.style.overflow = "";
     }
 
-    document.getElementById("getStartedBtn").addEventListener("click", () => openExpandedSteps(loadSlide()));
+    document.getElementById("getStartedBtn").addEventListener("click", () => {
+      openExpandedSteps(Math.max(loadSlide(), 1));
+    });
     document.getElementById("closeExpandedStepsDialog").addEventListener("click", closeExpandedSteps);
     document.getElementById("expandedStepsPrev").addEventListener("click", () => expandedStepsSwiper.slidePrev());
     document.getElementById("expandedStepsNext").addEventListener("click", () => expandedStepsSwiper.slideNext());
@@ -2271,17 +2358,51 @@ ${renderPrintRecipe(recipe)}
       });
     });
 
-    const imgPromptBtn = document.getElementById("copyImagePrompt");
-    if (imgPromptBtn) {
-      imgPromptBtn.addEventListener("click", async () => {
-        const fullPrompt = IMAGE_STYLE + "\\n\\n" + (RECIPE.imagePrompt || "");
-        try {
-          await copyText(fullPrompt);
-          imgPromptBtn.textContent = "✓ Copied";
-          setTimeout(() => { imgPromptBtn.textContent = "📷 Prompt"; }, 1800);
-        } catch(e) {
-          openCopyPromptDialog(fullPrompt);
-        }
+    const promptMenu = document.getElementById("promptMenu");
+    if (promptMenu) {
+      const promptTriggerLabel = promptMenu.querySelector(".prompt-menu-label");
+      const defaultPromptLabel = promptTriggerLabel?.textContent || "Prompt";
+
+      function closePromptMenu() {
+        promptMenu.removeAttribute("open");
+      }
+
+      promptMenu.querySelectorAll("[data-copy-prompt]").forEach(item => {
+        item.addEventListener("click", async () => {
+          const copyType = item.dataset.copyPrompt;
+          let promptText = "";
+
+          if (copyType === "image") {
+            promptText = IMAGE_STYLE + "\\n\\n" + (RECIPE.imagePrompt || "");
+          } else if (copyType === "recipe") {
+            promptText = buildPrompt("start");
+          }
+
+          try {
+            await copyText(promptText);
+            closePromptMenu();
+            item.dataset.copied = "true";
+            if (promptTriggerLabel) promptTriggerLabel.textContent = "Copied";
+            window.setTimeout(() => {
+              delete item.dataset.copied;
+              if (promptTriggerLabel) promptTriggerLabel.textContent = defaultPromptLabel;
+            }, 1800);
+          } catch (e) {
+            console.warn("[copy] Prompt menu copy failed, opening dialog:", e);
+            closePromptMenu();
+            openCopyPromptDialog(promptText);
+          }
+        });
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!promptMenu.open) return;
+        if (promptMenu.contains(e.target)) return;
+        closePromptMenu();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && promptMenu.open) closePromptMenu();
       });
     }
 
@@ -2346,18 +2467,20 @@ ${renderPrintRecipe(recipe)}
 
 // ─── Index page ───────────────────────────────────────────────────────────────
 
-function buildIndex(entries) {
+function buildIndex(entries, addedAt = {}) {
   // entries: [{ name, recipe, imageFile }]
+  // addedAt: { slug: ISO date the recipe JSON was first committed } — drives the "new recipes" callout
+  const recipeMeta = entries.map(({ name, recipe }) => ({ slug: name, title: recipe.title, addedAt: addedAt[name] || null }));
   const cards = entries.map(({ name, recipe, imageFile }) => {
     const stepCount = recipe.slides.filter(s => s.checkboxLabel).length;
     const chips = recipe.chips.slice(0, 3).map(renderChip).join("\n          ");
     const thumb = renderIndexThumb(recipe, name, imageFile);
     return `
-    <a class="icard" href="${name}.html">
+    <a class="icard" href="${name}.html" data-slug="${name}">
       ${thumb}
       <div class="icard-head">
         <div>
-          <p class="kicker">${stepCount} steps</p>
+          <p class="kicker">${stepCount} steps<span class="new-badge">New</span></p>
           <h2 class="h">${recipe.title}</h2>
           <p class="muted">${recipe.subtitle}</p>
         </div>
@@ -2526,6 +2649,44 @@ function buildIndex(entries) {
       width:8px; height:8px; border-radius:999px;
       background:var(--accent); box-shadow:0 0 0 4px var(--accent-glow);
     }
+    .new-badge{
+      display:none; margin-left:8px; padding:2px 7px; border-radius:999px;
+      background:var(--accent); color:#fff; letter-spacing:.12em; font-size:10px; vertical-align:1px;
+    }
+    .icard.is-new .new-badge{ display:inline-block; }
+    .icard.is-new{ border-color:color-mix(in srgb,var(--accent) 55%,var(--border)); }
+    .new-callout{
+      position:relative; margin:0 0 20px; padding:16px 52px 16px 18px;
+      border-radius:var(--radius-xl); border:1px solid color-mix(in srgb,var(--accent) 60%,var(--border));
+      border-left:4px solid var(--accent);
+      background:linear-gradient(135deg,var(--accent-glow),transparent 70%),var(--background-secondary);
+      box-shadow:var(--shadow-elevated);
+      animation:new-callout-in .35s ease both;
+    }
+    .new-callout[hidden]{ display:none; }
+    .new-callout.is-leaving{ animation:new-callout-out .22s ease both; }
+    @keyframes new-callout-in{ from{ opacity:0; transform:translateY(-6px); } to{ opacity:1; transform:none; } }
+    @keyframes new-callout-out{ to{ opacity:0; transform:translateY(-6px); } }
+    .new-callout .kicker{ color:var(--accent); }
+    .new-callout-title{ margin:0 0 10px; font-size:18px; font-weight:900; line-height:1.2; }
+    .new-callout-list{ display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; }
+    .new-callout-list a{
+      display:inline-flex; align-items:center; gap:6px;
+      padding:7px 12px; border-radius:999px;
+      border:1px solid var(--border-strong); background:var(--surface-muted);
+      color:var(--foreground-primary); font-size:var(--text-sm); font-weight:700; text-decoration:none;
+    }
+    .new-callout-list a:hover{ border-color:var(--accent); }
+    .new-callout-close{
+      position:absolute; top:12px; right:12px;
+      appearance:none; width:32px; height:32px; border-radius:10px;
+      border:1px solid var(--border); background:var(--surface-muted);
+      color:var(--foreground-secondary); display:grid; place-items:center;
+      cursor:pointer; padding:0; -webkit-tap-highlight-color:transparent;
+    }
+    .new-callout-close:hover{ color:var(--foreground-primary); border-color:var(--border-strong); }
+    .new-callout-close svg{ width:16px; height:16px; }
+    @media (prefers-reduced-motion: reduce){ .new-callout,.new-callout.is-leaving{ animation:none; } }
     .empty{ color:var(--foreground-secondary); font-size:var(--text-sm); text-align:center; padding:40px 0; }
     .index-bottombar{
       position:fixed; left:0; right:0; bottom:0; z-index:10;
@@ -2594,6 +2755,12 @@ function buildIndex(entries) {
       </div>
       <button class="theme-toggle" type="button" role="switch" aria-checked="true" aria-label="Switch between light and dark theme" id="themeToggle"></button>
     </div>
+    <section class="new-callout" id="newCallout" hidden aria-live="polite">
+      <p class="kicker">Just added</p>
+      <p class="new-callout-title" id="newCalloutTitle">New recipes</p>
+      <ul class="new-callout-list" id="newCalloutList"></ul>
+      <button class="new-callout-close" type="button" id="newCalloutClose" aria-label="Dismiss new recipes">${HI.xMarkSmall}</button>
+    </section>
     <div class="list">
 ${cards || '      <p class="empty">No recipes yet.</p>'}
     </div>
@@ -2660,6 +2827,60 @@ ${cards || '      <p class="empty">No recipes yet.</p>'}
       renderTabs();
       window.addEventListener("storage", function(e){
         if (e.key === LS_PINS) renderTabs();
+      });
+    })();
+    (function(){
+      // "New recipes" callout: anything not in the seen-list is new. On a device's first visit,
+      // recipes committed within the last FRESH_DAYS count as new; everything older is pre-seen.
+      var LS_SEEN = "recipe_cards_seen_v1";
+      var FRESH_DAYS = 7;
+      var RECIPES = ${JSON.stringify(recipeMeta).replace(/</g, "\\u003c")};
+      var callout = document.getElementById("newCallout");
+      var list = document.getElementById("newCalloutList");
+      var title = document.getElementById("newCalloutTitle");
+
+      function loadSeen(){
+        try{
+          var raw = localStorage.getItem(LS_SEEN);
+          if (raw === null) return null;
+          var arr = JSON.parse(raw);
+          return Array.isArray(arr) ? arr : [];
+        }catch(e){ return []; }
+      }
+      function saveSeen(arr){
+        try{ localStorage.setItem(LS_SEEN, JSON.stringify(arr)); }catch(e){}
+      }
+
+      var seen = loadSeen();
+      if (seen === null) {
+        var cutoff = new Date().getTime() - FRESH_DAYS * 864e5;
+        seen = RECIPES.filter(function(r){
+          return !r.addedAt || new Date(r.addedAt).getTime() < cutoff;
+        }).map(function(r){ return r.slug; });
+        saveSeen(seen);
+      }
+      var fresh = RECIPES.filter(function(r){ return seen.indexOf(r.slug) === -1; })
+        .sort(function(a, b){ return (b.addedAt || "").localeCompare(a.addedAt || ""); });
+      if (!fresh.length) return;
+
+      fresh.forEach(function(r){
+        var card = document.querySelector('.icard[data-slug="' + r.slug + '"]');
+        if (card) card.classList.add("is-new");
+        var li = document.createElement("li");
+        var a = document.createElement("a");
+        a.href = r.slug + ".html";
+        a.textContent = r.title;
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      title.textContent = fresh.length === 1 ? "1 new recipe to try" : fresh.length + " new recipes to try";
+      callout.hidden = false;
+
+      document.getElementById("newCalloutClose").addEventListener("click", function(){
+        saveSeen(seen.concat(fresh.map(function(r){ return r.slug; })));
+        document.querySelectorAll(".icard.is-new").forEach(function(c){ c.classList.remove("is-new"); });
+        callout.classList.add("is-leaving");
+        setTimeout(function(){ callout.hidden = true; }, 220);
       });
     })();
     (function(){
@@ -2821,6 +3042,11 @@ function copyImagesToDist(outDir) {
 
 async function processFile(src) {
   const recipe = JSON.parse(readFileSync(src, "utf8"));
+  const miseTitle = recipe.slides?.[1]?.title;
+  if (miseTitle !== "Mise en Place") {
+    console.error(`  ✗ ${src}: slides[1].title must be "Mise en Place" (got ${JSON.stringify(miseTitle ?? null)})`);
+    process.exit(1);
+  }
   const name = basename(src, ".json");
   const imageFile = await resolveImage(name, recipe);
   const outDir = join(__dirname, "dist");
@@ -2829,6 +3055,32 @@ async function processFile(src) {
   writeFileSync(out, buildHTML(recipe, name, imageFile), "utf8");
   console.log(`  ✓ ${src} → dist/${name}.html`);
   return { name, recipe, imageFile };
+}
+
+// First-commit date per recipe slug (needs full git history; uncommitted recipes count as "now").
+function recipeAddedDates() {
+  const dates = {};
+  try {
+    const out = execSync("git log --diff-filter=A --format=%x00%cI --name-only -- src/recipes", {
+      cwd: __dirname, encoding: "utf8", stdio: ["ignore", "pipe", "ignore"],
+    });
+    let current = null;
+    for (const line of out.split("\n")) {
+      if (line.startsWith("\0")) current = line.slice(1).trim();
+      else if (line.endsWith(".json") && current) {
+        const slug = basename(line.trim(), ".json");
+        if (!dates[slug]) dates[slug] = current;
+      }
+    }
+  } catch (e) {
+    return dates;
+  }
+  const now = new Date().toISOString();
+  for (const f of readdirSync(join(__dirname, "src", "recipes"))) {
+    const slug = basename(f, ".json");
+    if (f.endsWith(".json") && !dates[slug]) dates[slug] = now;
+  }
+  return dates;
 }
 
 async function main() {
@@ -2855,7 +3107,7 @@ async function main() {
     entries.push(await processFile(join(recipesDir, f)));
   }
 
-  writeFileSync(join(outDir, "index.html"), buildIndex(entries), "utf8");
+  writeFileSync(join(outDir, "index.html"), buildIndex(entries, recipeAddedDates()), "utf8");
   console.log(`  ✓ index → dist/index.html (${entries.length} recipe${entries.length === 1 ? "" : "s"})`);
 
   const manifest = {
