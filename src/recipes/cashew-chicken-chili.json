@@ -32,7 +32,7 @@
       "<strong>⅓ cup plain whole-milk yogurt</strong>, for serving",
       "Cooked white or jasmine rice, for serving"
     ],
-    "callout": "<strong>Two jobs for the cashews:</strong> a third get blended into the chile purée for silkiness, the rest stay whole and toasted, stirred in at the end for crunch.",
+    "callout": "<strong>Two jobs for the cashews:</strong> half get blended into the chile purée for silkiness, the other half stay whole and toasted, stirred in at the end for crunch.",
     "shoppingList": [
       { "item": "Dried ancho chiles (3)" },
       { "item": "Chicken broth (2 cups)", "substitutes": ["Bouillon + water"] },
@@ -67,6 +67,7 @@
         {
           "type": "ul",
           "items": [
+            "<strong>Mise en place</strong> — chop the onion, garlic, chipotles, chocolate, and cilantro, rinse the beans, and measure the spices and broth",
             "<strong>Toast + blend</strong> the chile purée — anchos, chipotles, cashews, broth",
             "<strong>Build the base</strong> — onion, garlic, warm spices",
             "<strong>Simmer the chicken</strong> in the purée until fall-apart tender",
@@ -82,6 +83,42 @@
     },
     {
       "kicker": "Step 1",
+      "title": "Mise en Place",
+      "checkboxLabel": "Everything measured, prepped, and ready",
+      "measurements": [
+        { "item": "Dried ancho chiles", "qty": "3, stemmed and seeded" },
+        { "item": "Chicken broth", "qty": "2 cups" },
+        { "item": "Raw cashews", "qty": "⅔ cup", "alts": ["Roasted unsalted cashews"] },
+        { "item": "Chipotle chiles in adobo", "qty": "2, chopped, plus 1 tbsp sauce" },
+        { "item": "Olive oil", "qty": "2 tbsp" },
+        { "item": "Chicken thighs", "qty": "2 lbs boneless, skinless, trimmed" },
+        { "item": "Onion", "qty": "1 large, chopped" },
+        { "item": "Garlic", "qty": "4 cloves, minced", "alts": ["Garlic paste"] },
+        { "item": "Ground cumin", "qty": "1 tbsp" },
+        { "item": "Ground coriander", "qty": "1 tsp" },
+        { "item": "Cinnamon stick", "qty": "1", "alts": ["½ tsp ground cinnamon"] },
+        { "item": "Kosher salt", "qty": "1½ tsp" },
+        { "item": "Diced tomatoes", "qty": "14.5 oz can, with juice" },
+        { "item": "Kidney beans", "qty": "15 oz can, rinsed", "alts": ["Black beans", "Pinto beans"] },
+        { "item": "Bittersweet chocolate", "qty": "1 oz, chopped" },
+        { "item": "Fresh cilantro", "qty": "⅓ cup, chopped" },
+        { "item": "Plain yogurt", "qty": "⅓ cup", "alts": ["Sour cream", "Mexican crema"] }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Stem and seed</strong> the anchos. <strong>Chop</strong> the chipotles and measure out the adobo sauce.",
+            "<strong>Chop</strong> the onion, <strong>mince</strong> the garlic, and <strong>chop</strong> the chocolate and cilantro.",
+            "<strong>Trim</strong> the chicken thighs. <strong>Rinse and drain</strong> the beans.",
+            "Measure the <strong>cumin, coriander, salt, and cinnamon stick</strong> into one small bowl—they go in together.",
+            "Start the <strong>rice</strong> now if serving it, and stage a dry skillet, a heatproof bowl, a blender, and a large Dutch oven."
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Step 2",
       "title": "Toast Cashews + Make the Chile Purée",
       "checkboxLabel": "Purée blended, cashews toasted and set aside",
       "measurements": [
@@ -107,7 +144,7 @@
       ]
     },
     {
-      "kicker": "Step 2",
+      "kicker": "Step 3",
       "title": "Build the Base",
       "checkboxLabel": "Onion softened, spices bloomed",
       "measurements": [
@@ -131,12 +168,12 @@
       ]
     },
     {
-      "kicker": "Step 3",
+      "kicker": "Step 4",
       "title": "Simmer the Chicken",
       "checkboxLabel": "Chicken simmered until fork-tender",
       "measurements": [
         { "item": "Chicken thighs", "qty": "2 lbs" },
-        { "item": "Chile purée", "qty": "all of it (from Step 1)" },
+        { "item": "Chile purée", "qty": "all of it (from Step 2)" },
         { "item": "Diced tomatoes", "qty": "14.5 oz can, with juice" }
       ],
       "body": [
@@ -155,7 +192,7 @@
       ]
     },
     {
-      "kicker": "Step 4",
+      "kicker": "Step 5",
       "title": "Shred + Finish",
       "checkboxLabel": "Chicken shredded, beans + chocolate stirred in",
       "measurements": [
@@ -179,19 +216,20 @@
       ]
     },
     {
-      "kicker": "Step 5",
+      "kicker": "Step 6",
       "title": "Swirl + Serve",
       "checkboxLabel": "Yogurt swirled in, plated over rice",
       "measurements": [
         { "item": "Plain yogurt", "qty": "⅓ cup" },
-        { "item": "Fresh cilantro", "qty": "remaining ~2 tbsp" }
+        { "item": "Fresh cilantro", "qty": "⅓ cup, divided" }
       ],
       "body": [
         {
           "type": "ul",
           "items": [
+            "Stir <strong>half the cilantro</strong> into the yogurt.",
             "Spoon the chili over <strong>cooked rice</strong> in bowls.",
-            "Swirl a spoonful of <strong>yogurt</strong> into each bowl and scatter with the <strong>remaining cilantro</strong>."
+            "Swirl a spoonful of the <strong>cilantro yogurt</strong> into each bowl and scatter with the <strong>remaining cilantro</strong>."
           ]
         },
         { "type": "spacer" },
