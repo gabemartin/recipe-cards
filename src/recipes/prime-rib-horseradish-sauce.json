@@ -1,0 +1,244 @@
+{
+  "title": "Prime Rib with Horseradish Sauce",
+  "imagePrompt": "A bone-in standing rib roast with a deep mahogany, crackling fat cap crusted in coarse black pepper, flecks of rosemary, and thyme, with several thick slices carved from one end. The cut faces are an even rosy pink from edge to edge, with only a thin brown rim beneath the crust and soft ribbons of ivory fat running through the meat. Clear reddish-brown juices pool under the slices. Beside them sits a thick, ivory-white horseradish cream speckled with black pepper and chopped chives, with a spoonful slumping over the edge of one slice.",
+  "subtitle": "Salted overnight, roasted low at 250°F, then blasted at 500°F for a crackling crust. Served with a cold, punchy horseradish cream.",
+  "image": "https://www.tasteofhome.com/wp-content/uploads/2025/03/Prime-Rib-with-Horseradish-Sauce_EXPS_FT25_27748_JR_0325_1.jpg",
+  "storageKey": "prime_rib_horseradish_sauce_checks_v1",
+  "chips": [
+    { "dot": true, "label": "Protein", "value": "6–7 lb bone-in rib roast" },
+    { "label": "Serves", "value": "6–8" },
+    { "label": "Pull at", "value": "115–120°F (med-rare)" },
+    { "label": "Start", "value": "1 day ahead" }
+  ],
+  "ingredients": {
+    "heading": "Ingredients",
+    "note": "Plan on about 1 lb of bone-in roast per person. Salt it the day before.",
+    "items": [
+      "<strong>1 bone-in beef rib roast</strong> (6–7 lb, 3 ribs), fat cap on, bones cut off and tied back on",
+      "<strong>2 tbsp Diamond Crystal kosher salt</strong> (or 1 tbsp Morton kosher), for the roast",
+      "<strong>1 tbsp olive oil</strong>",
+      "<strong>1 tbsp coarsely ground black pepper</strong>, for the roast",
+      "<strong>1 tbsp fresh rosemary</strong>, minced",
+      "<strong>1 tbsp fresh thyme</strong>, minced",
+      "<strong>2 tsp garlic powder</strong>",
+      "<strong>1 cup sour cream</strong>, for the sauce",
+      "<strong>¼ cup mayonnaise</strong>, for the sauce",
+      "<strong>¼ cup prepared horseradish</strong>, drained (up to ⅓ cup for more heat)",
+      "<strong>2 tsp Dijon mustard</strong>, for the sauce",
+      "<strong>2 tbsp chives</strong>, finely chopped, for the sauce",
+      "<strong>¼ tsp Worcestershire sauce</strong>, for the sauce",
+      "<strong>1 tsp coarsely ground black pepper</strong>, for the sauce",
+      "<strong>¼ tsp kosher salt</strong>, for the sauce",
+      "Flaky salt, for serving (optional)"
+    ],
+    "callout": "<strong>You need a thermometer.</strong> Roasts of the same weight can finish an hour apart. A leave-in probe is ideal; an instant-read works too.",
+    "shoppingList": [
+      { "item": "Bone-in beef rib roast (6–7 lb, 3 ribs); ask the butcher to cut the bones off and tie them back on", "substitutes": ["Boneless ribeye roast (4–5 lb)"] },
+      { "item": "Kosher salt" },
+      { "item": "Whole black peppercorns", "substitutes": ["Coarse ground black pepper"] },
+      { "item": "Olive oil" },
+      { "item": "Fresh rosemary (1 small bunch)", "substitutes": ["Dried rosemary (1 tsp)"] },
+      { "item": "Fresh thyme (1 small bunch)", "substitutes": ["Dried thyme (1 tsp)"] },
+      { "item": "Garlic powder" },
+      { "item": "Sour cream (8 oz)", "substitutes": ["Crème fraîche"] },
+      { "item": "Mayonnaise" },
+      { "item": "Prepared horseradish (1 jar, refrigerated section; not creamy style)" },
+      { "item": "Dijon mustard" },
+      { "item": "Worcestershire sauce" },
+      { "item": "Fresh chives (1 small bunch)", "substitutes": ["Scallion greens"] },
+      { "item": "Meat thermometer, if you don't own one" }
+    ]
+  },
+  "slides": [
+    {
+      "kicker": "Overview",
+      "title": "What You're Making",
+      "body": [
+        { "type": "p", "html": "A <strong>reverse-seared</strong> prime rib. Roasting low first keeps the meat pink almost to the edge, and a short blast of high heat at the end gives you the crust." },
+        { "type": "spacer" },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mise en place</strong> — measure the salt, mix the pepper-herb rub, chop the chives, and set up the rack and thermometer",
+            "<strong>Salt</strong> the roast 1–2 days ahead",
+            "<strong>Stir together the sauce</strong> and chill it",
+            "<strong>Roast at 250°F</strong> to 115–120°F inside, about 3½–4 hours",
+            "<strong>Rest</strong> 30–60 min while the oven heats to 500°F",
+            "<strong>Sear</strong> 6–10 min, carve, and serve"
+          ]
+        },
+        { "type": "callout", "html": "<strong>Work back from dinner:</strong> put the roast in 5½ hours before you want to eat. For a 6:00 dinner, that's 12:30. If it finishes early, the rest can stretch to 75 minutes." }
+      ]
+    },
+    {
+      "kicker": "Step 1",
+      "title": "Mise en Place",
+      "checkboxLabel": "Rub mixed, roast trimmed, rack ready",
+      "measurements": [
+        { "item": "Bone-in rib roast", "qty": "6–7 lb", "alts": ["Boneless ribeye roast"] },
+        { "item": "Kosher salt (roast)", "qty": "2 tbsp (1 if Morton)" },
+        { "item": "Black pepper (roast)", "qty": "1 tbsp, coarse" },
+        { "item": "Rosemary", "qty": "1 tbsp, minced", "alts": ["1 tsp dried"] },
+        { "item": "Thyme", "qty": "1 tbsp, minced", "alts": ["1 tsp dried"] },
+        { "item": "Garlic powder", "qty": "2 tsp" },
+        { "item": "Olive oil", "qty": "1 tbsp" },
+        { "item": "Sour cream", "qty": "1 cup", "alts": ["Crème fraîche"] },
+        { "item": "Mayonnaise", "qty": "¼ cup" },
+        { "item": "Prepared horseradish", "qty": "¼ cup, drained" },
+        { "item": "Dijon mustard", "qty": "2 tsp" },
+        { "item": "Chives", "qty": "2 tbsp, chopped", "alts": ["Scallion greens"] },
+        { "item": "Worcestershire sauce", "qty": "¼ tsp" },
+        { "item": "Black pepper (sauce)", "qty": "1 tsp, coarse" },
+        { "item": "Kosher salt (sauce)", "qty": "¼ tsp" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Day before:</strong> clear fridge space, measure the <strong>roast salt</strong>, and set a <strong>wire rack over a rimmed sheet pan</strong>.",
+            "If the butcher didn't do it, <strong>slice the bones off</strong> in one slab, following their curve. Keep the bones and some <strong>kitchen twine</strong>.",
+            "<strong>Roast day:</strong> mince the <strong>rosemary and thyme</strong> and mix with the <strong>1 tbsp pepper and garlic powder</strong>.",
+            "Chop the <strong>chives</strong>, drain the <strong>horseradish</strong>, and measure the rest of the sauce ingredients.",
+            "Set out a <strong>meat thermometer, foil, and a carving board</strong> with a groove."
+          ]
+        },
+        { "type": "callout", "html": "<strong>Check your salt box.</strong> Morton kosher is about twice as salty by the spoonful as Diamond Crystal, so use half as much." }
+      ]
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Salt the Day Before",
+      "checkboxLabel": "Score, salt, tie, and refrigerate uncovered",
+      "measurements": [
+        { "item": "Rib roast", "qty": "6–7 lb" },
+        { "item": "Kosher salt", "qty": "2 tbsp (1 if Morton)" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Pat the roast <strong>very dry</strong>.",
+            "<strong>Score the fat cap</strong> in a 1-inch crosshatch. Cut through the fat, not into the meat.",
+            "Rub the <strong>salt</strong> over every side and into the cuts.",
+            "Set the meat back on its bones and <strong>tie between the ribs</strong>.",
+            "Refrigerate on the rack, <strong>uncovered, 24–48 hours</strong>."
+          ]
+        },
+        { "type": "callout", "html": "<strong>Short on time?</strong> Overnight is still well worth it. The salt seasons the meat and the fridge air dries the surface, which helps the crust." }
+      ]
+    },
+    {
+      "kicker": "Step 3",
+      "title": "Make the Horseradish Sauce",
+      "checkboxLabel": "Stir sauce together and chill",
+      "measurements": [
+        { "item": "Sour cream", "qty": "1 cup", "alts": ["Crème fraîche"] },
+        { "item": "Mayonnaise", "qty": "¼ cup" },
+        { "item": "Prepared horseradish", "qty": "¼ cup, drained" },
+        { "item": "Dijon mustard", "qty": "2 tsp" },
+        { "item": "Chives", "qty": "2 tbsp", "alts": ["Scallion greens"] },
+        { "item": "Worcestershire sauce", "qty": "¼ tsp" },
+        { "item": "Black pepper", "qty": "1 tsp, coarse" },
+        { "item": "Kosher salt", "qty": "¼ tsp" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Stir <strong>everything</strong> together until smooth.",
+            "Cover and chill <strong>at least 30 minutes</strong>, or make it the day before.",
+            "<strong>Taste again</strong> before serving. Add horseradish a teaspoon at a time, up to ⅓ cup total."
+          ]
+        },
+        { "type": "callout", "html": "<strong>Drain the horseradish</strong> in a small strainer first, or the sauce turns thin." }
+      ]
+    },
+    {
+      "kicker": "Step 4",
+      "title": "Rub + Roast Low",
+      "checkboxLabel": "Roast at 250°F to 115–120°F inside",
+      "measurements": [
+        { "item": "Olive oil", "qty": "1 tbsp" },
+        { "item": "Pepper-herb rub", "qty": "all of it" },
+        { "item": "Oven", "qty": "250°F" },
+        { "item": "Time", "qty": "~3½–4 hr; check from 2½ hr" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Heat the oven to <strong>250°F</strong>, rack in the lower middle.",
+            "Rub the roast with the <strong>oil</strong>, then the <strong>pepper-herb rub</strong>. Don't add more salt.",
+            "Set it <strong>fat side up</strong> on the rack. Put the probe in the <strong>center of the meat, away from bone</strong>.",
+            "Roast until the center hits your pull temperature:",
+            "<strong>Rare:</strong> pull at 110°F",
+            "<strong>Medium-rare:</strong> pull at 115–120°F",
+            "<strong>Medium:</strong> pull at 125°F"
+          ]
+        },
+        { "type": "callout", "html": "<strong>Pull it early on purpose.</strong> It can climb about 10°F as it rests, and the sear adds a little more. No basting needed." }
+      ]
+    },
+    {
+      "kicker": "Step 5",
+      "title": "Rest + Heat the Oven",
+      "checkboxLabel": "Rest under loose foil, oven to 500°F",
+      "measurements": [
+        { "item": "Rest", "qty": "30–60 min (75 max)" },
+        { "item": "Oven", "qty": "500°F" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Take the roast out and <strong>tent loosely with foil</strong>.",
+            "<strong>Pour the fat</strong> off the sheet pan so it doesn't smoke during the sear.",
+            "Turn the oven up to <strong>500°F</strong> and let it heat fully.",
+            "Use this window for <strong>side dishes</strong>."
+          ]
+        },
+        { "type": "callout", "html": "<strong>This is your buffer.</strong> Hold the roast here until everyone is nearly ready to sit down, then sear." }
+      ]
+    },
+    {
+      "kicker": "Step 6",
+      "title": "Sear the Crust",
+      "checkboxLabel": "Sear at 500°F until deep brown",
+      "measurements": [
+        { "item": "Oven", "qty": "500°F" },
+        { "item": "Time", "qty": "6–10 min" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Turn on the <strong>vent fan</strong>.",
+            "Take off the foil and return the roast, <strong>fat side up</strong>.",
+            "Sear <strong>6–10 minutes</strong>, until the fat cap is <strong>deep brown and sizzling</strong>.",
+            "Pull it as soon as the crust looks right."
+          ]
+        },
+        { "type": "callout", "html": "<strong>Stay close.</strong> Start looking at 5 minutes. The herbs and fat go from browned to burnt quickly." }
+      ]
+    },
+    {
+      "kicker": "Step 7",
+      "title": "Carve + Serve",
+      "checkboxLabel": "Carve and serve with cold sauce",
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Carve <strong>right away</strong>. It has already rested.",
+            "Snip the twine and <strong>lift off the bones</strong>.",
+            "Slice <strong>across the grain, ½–¾ inch thick</strong>.",
+            "Spoon the board juices over the meat and finish with <strong>flaky salt</strong>.",
+            "Serve with the <strong>cold horseradish sauce</strong>.",
+            "Refrigerate leftovers <strong>within 2 hours</strong>. The beef keeps 3–4 days. Don't freeze the sauce, because it turns grainy."
+          ]
+        },
+        { "type": "callout", "html": "<strong>Cooking for someone pregnant, elderly, very young, or immunocompromised?</strong> The USDA minimum for beef roasts is 145°F plus a 3-minute rest, which is above medium-rare. Heat their slices in simmering beef broth until they reach 145°F." }
+      ]
+    }
+  ]
+}
