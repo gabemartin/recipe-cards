@@ -535,6 +535,7 @@ li{ margin: 5px 0; }
 .tabbar::-webkit-scrollbar{ display:none; }
 .tabbar:empty{ display:none; }
 .tabbar[data-has-pins="false"] .pin-toggle{ margin-right:0; }
+.expanded-steps-footer .tabbar[data-has-pins="false"]{ display:none; }
 .pin-toggle{
   appearance:none;
   flex-shrink:0;
@@ -1744,7 +1745,7 @@ ${expandedSlidesHtml}
         <button class="btn" id="expandedStepsPrev" type="button" aria-label="Previous step">${HI.chevronLeft}<span>Prev</span></button>
         <button class="btn primary" id="expandedStepsNext" type="button" aria-label="Next step"><span>Next</span>${HI.chevronRight}</button>
       </div>
-      <div class="tabbar" role="tablist" aria-label="Pinned recipes">
+      <div class="tabbar" data-has-pins="false" role="tablist" aria-label="Pinned recipes">
         <button class="pin-toggle" type="button" aria-pressed="false" aria-label="Pin this recipe">
           ${HI.bookmarkOutline}
         </button>
