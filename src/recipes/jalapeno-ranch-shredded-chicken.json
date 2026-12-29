@@ -1,0 +1,206 @@
+{
+  "title": "Jalapeño Ranch Creamy Shredded Chicken",
+  "imagePrompt": "A shallow bowl heaped with tender shredded chicken bound in a thick, creamy, pale ivory sauce, tinted light gold where melted cheddar has pulled into strands. Soft, diced green jalapeños are flecked all the way through. Crumbled crisp bacon, deep reddish-brown with darker edges, is scattered over the top against the pale chicken. The sauce clings to the meat with a little pooling around the edge, and sliced green onion adds bright green on top.",
+  "subtitle": "Small-batch slow cooker chicken with cream of chicken soup, cream cheese, ranch, jalapeños, cheddar, and optional crispy bacon.",
+  "storageKey": "jalapeno_ranch_shredded_chicken_checks_v2",
+  "chips": [
+    { "dot": true, "label": "Protein", "value": "2 chicken breasts" },
+    {              "label": "Serves",  "value": "3" },
+    {              "label": "Cook",    "value": "High 2–3 hrs or low 4–5 hrs" },
+    {              "label": "Topping", "value": "Crispy bacon (optional)" }
+  ],
+  "ingredients": {
+    "heading": "Ingredients",
+    "note": "A small batch for 3. The full can of soup makes the sauce, so no water is needed.",
+    "items": [
+      "<strong>Chicken</strong>",
+      "<strong>2 boneless skinless chicken breasts</strong>, fully thawed",
+      "<strong>1 full can (10 oz) cream of chicken soup</strong>",
+      "<strong>4 oz cream cheese</strong>, cubed",
+      "<strong>⅔ packet dry ranch seasoning</strong>",
+      "<strong>2 fresh jalapeños</strong>, seeded and diced",
+      "<strong>⅔ tsp garlic powder</strong>",
+      "<strong>⅔ tsp ground cumin</strong>",
+      "<strong>⅔ cup shredded cheddar</strong> (stirred in at the end)",
+      "<strong>2 tsp lime juice</strong> (stirred in at the end)",
+      "<strong>Optional bacon</strong>",
+      "<strong>3–4 slices bacon</strong>, cooked crisp and crumbled",
+      "<strong>To serve</strong>",
+      "Flour tortillas, tortilla chips, or rice",
+      "Sliced green onion (optional)"
+    ],
+    "callout": "<strong>Key rule:</strong> Do not add salt until the end. The cream of chicken soup, ranch seasoning, cheddar, and bacon are already salty.",
+    "shoppingList": [
+      { "item": "2 boneless skinless chicken breasts", "substitutes": ["Boneless skinless chicken thighs"] },
+      { "item": "Cream of chicken soup (10 oz can)" },
+      { "item": "Cream cheese (4 oz)", "substitutes": ["Neufchâtel"] },
+      { "item": "Dry ranch seasoning (1 packet, uses ⅔)" },
+      { "item": "2 fresh jalapeños", "substitutes": ["Serranos (hotter)", "Canned diced green chiles (mild)"] },
+      { "item": "1 lime" },
+      { "item": "Cheddar (⅔ cup shredded)", "substitutes": ["Monterey Jack", "Pepper Jack", "Colby Jack"] },
+      { "item": "Bacon (3–4 slices, optional)" },
+      { "item": "Garlic powder" },
+      { "item": "Ground cumin" },
+      { "item": "Flour tortillas", "substitutes": ["Tortilla chips", "Rice"] },
+      { "item": "Green onions (optional)" }
+    ]
+  },
+  "slides": [
+    {
+      "kicker": "Overview",
+      "title": "What You're Making",
+      "body": [
+        {
+          "type": "p",
+          "html": "Creamy, tangy, a little spicy shredded chicken for three. The slow cooker does nearly all the work; crispy bacon goes in at the end if you want it."
+        },
+        { "type": "spacer" },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mise en place</strong> — thaw chicken, cube cream cheese, dice jalapeños, shred cheddar, juice lime, measure seasonings",
+            "<strong>Load the slow cooker</strong> with chicken, soup, seasonings, jalapeños, and cream cheese",
+            "<strong>Cook the bacon</strong> near the end, if using",
+            "<strong>Shred + finish</strong> with cheddar, lime, and half the bacon",
+            "<strong>Serve</strong> in tortillas, over rice, or with chips"
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Do not add salt until the end.</strong> The soup, ranch, cheddar, and bacon are already salty."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 1",
+      "title": "Mise en Place",
+      "checkboxLabel": "Everything measured, prepped, and ready",
+      "measurements": [
+        { "item": "Chicken breasts", "qty": "2, fully thawed", "alts": ["Boneless thighs"] },
+        { "item": "Cream of chicken soup", "qty": "1 full can (10 oz)" },
+        { "item": "Cream cheese", "qty": "4 oz, cubed" },
+        { "item": "Ranch seasoning", "qty": "⅔ packet" },
+        { "item": "Fresh jalapeños", "qty": "2, seeded + diced", "alts": ["Serranos", "Canned green chiles"] },
+        { "item": "Garlic powder", "qty": "⅔ tsp" },
+        { "item": "Ground cumin", "qty": "⅔ tsp" },
+        { "item": "Cheddar", "qty": "⅔ cup, shredded", "alts": ["Monterey Jack", "Pepper Jack"] },
+        { "item": "Lime juice", "qty": "2 tsp" },
+        { "item": "Bacon (optional)", "qty": "3–4 slices" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Make sure the <strong>chicken is fully thawed</strong>.",
+            "Cube the <strong>4 oz cream cheese</strong>.",
+            "Seed and dice the <strong>2 jalapeños</strong>, then wash your hands well.",
+            "Shred <strong>⅔ cup cheddar</strong> and refrigerate it until the end.",
+            "Measure the <strong>⅔ packet ranch, ⅔ tsp garlic powder, and ⅔ tsp cumin</strong>.",
+            "Juice the lime for <strong>2 tsp</strong>.",
+            "Set out the <strong>small slow cooker</strong>, <strong>skillet</strong>, and <strong>two forks</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>No ⅔ tsp measure?</strong> Use a slightly heaping ½ tsp."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Load the Slow Cooker",
+      "checkboxLabel": "Chicken in, lid on, timer set",
+      "measurements": [
+        { "item": "Chicken breasts", "qty": "2", "alts": ["Boneless thighs"] },
+        { "item": "Cream of chicken soup", "qty": "1 full can (10 oz)" },
+        { "item": "Ranch seasoning", "qty": "⅔ packet" },
+        { "item": "Garlic powder", "qty": "⅔ tsp" },
+        { "item": "Ground cumin", "qty": "⅔ tsp" },
+        { "item": "Fresh jalapeños", "qty": "2, seeded + diced" },
+        { "item": "Cream cheese", "qty": "4 oz, cubed" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Place the chicken in a <strong>single layer</strong> in the slow cooker.",
+            "Spread the <strong>full can of soup</strong> over the chicken.",
+            "Sprinkle on the <strong>ranch, garlic powder, and cumin</strong>.",
+            "Scatter the <strong>jalapeños</strong> over the top, then add the <strong>cream cheese</strong>.",
+            "Cover. Cook on <strong>high 2–3 hours</strong> or <strong>low 4–5 hours</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Do not add water or enchilada sauce.</strong> The soup is all the liquid this needs."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 3",
+      "title": "Cook the Optional Bacon",
+      "checkboxLabel": "Bacon cooked crisp and crumbled",
+      "measurements": [
+        { "item": "Bacon (optional)", "qty": "3–4 slices" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Near the end of the chicken's cooking time, cook the bacon in the skillet until <strong>crisp</strong>.",
+            "<strong>Drain and crumble</strong> it.",
+            "Reserve <strong>half for stirring in</strong> and <strong>half for topping</strong>."
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Step 4",
+      "title": "Shred + Finish",
+      "checkboxLabel": "Chicken shredded, cheddar melted in",
+      "measurements": [
+        { "item": "Cheddar", "qty": "⅔ cup, shredded", "alts": ["Monterey Jack", "Pepper Jack"] },
+        { "item": "Lime juice", "qty": "2 tsp" },
+        { "item": "Crumbled bacon", "qty": "half, if using" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Check that the thickest part of the chicken reaches <strong>165°F</strong> and shreds easily.",
+            "Shred with <strong>two forks</strong>, right in the slow cooker.",
+            "Stir until the cream cheese and soup form a <strong>smooth sauce</strong>.",
+            "Stir in the <strong>cheddar</strong> until melted, then the <strong>lime juice</strong>.",
+            "Stir in <strong>half the bacon</strong>, if using."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Taste before adding any salt.</strong> It may not need it."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 5",
+      "title": "Serve",
+      "checkboxLabel": "Topped and served",
+      "measurements": [
+        { "item": "Crumbled bacon", "qty": "remaining half, if using" },
+        { "item": "Green onion", "qty": "sliced, optional" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Top with the <strong>remaining bacon</strong> and <strong>green onion</strong>, if using.",
+            "Serve in <strong>warm flour tortillas</strong>, over <strong>rice</strong>, or with <strong>tortilla chips</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Leftovers:</strong> Refrigerate up to 4 days. Reheat gently with a splash of milk or broth if the sauce is too thick."
+        }
+      ]
+    }
+  ]
+}
