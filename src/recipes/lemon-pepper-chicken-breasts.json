@@ -1,0 +1,188 @@
+{
+  "title": "Lemon-Pepper Chicken Breasts",
+  "imagePrompt": "Thin chicken breast cutlets with a light, golden-brown floured crust, freckled with black pepper and darker at the edges where they met the pan. A thin, glossy lemon-butter sauce coats the tops and runs into a shallow, pale-yellow pool around them, carrying tiny bits of lightly golden garlic. Chopped parsley is scattered over the chicken, bright green against the browned crust. Where a cutlet is sliced, the meat is opaque white and juicy.",
+  "subtitle": "Thin, golden cutlets in a quick garlic, butter, and lemon pan sauce.",
+  "storageKey": "lemon_pepper_chicken_breasts_checks_v1",
+  "chips": [
+    { "dot": true, "label": "Protein", "value": "2 large chicken breasts (~1½ lbs)" },
+    {              "label": "Serves",  "value": "4" },
+    {              "label": "Time",    "value": "20 min" },
+    {              "label": "Sauce",   "value": "Lemon + garlic butter" }
+  ],
+  "ingredients": {
+    "heading": "Ingredients",
+    "note": "Adapted from Lidey Heuck, The New York Times. Store-bought lemon pepper does most of the seasoning; fresh lemon brightens the sauce.",
+    "items": [
+      "<strong>2 large boneless, skinless chicken breasts</strong> (12 oz each), patted dry",
+      "<strong>3 tbsp all-purpose flour</strong>",
+      "<strong>1 tbsp lemon-pepper seasoning</strong>",
+      "<strong>2 tbsp canola or avocado oil</strong>, plus more as needed",
+      "<strong>3 tbsp unsalted butter</strong>",
+      "<strong>1 large garlic clove</strong>, minced",
+      "<strong>3 tbsp lemon juice</strong> (from 1 lemon)",
+      "<strong>Chopped parsley</strong>, for serving"
+    ],
+    "callout": "<strong>Check the lemon-pepper label:</strong> The recipe adds no other salt because most blends include it. If yours is salt-free, season the chicken with salt too.",
+    "shoppingList": [
+      { "item": "2 large boneless, skinless chicken breasts (12 oz each)", "substitutes": ["4 thin-sliced chicken cutlets"] },
+      { "item": "Lemon-pepper seasoning" },
+      { "item": "All-purpose flour" },
+      { "item": "Canola oil", "substitutes": ["Avocado oil"] },
+      { "item": "Unsalted butter (1 stick)" },
+      { "item": "Garlic (1 head)", "substitutes": ["Garlic paste", "Jarred minced garlic"] },
+      { "item": "1 lemon" },
+      { "item": "Fresh parsley (1 bunch)" },
+      { "item": "Rice (optional, for serving)" },
+      { "item": "Broccoli (optional, for serving)", "substitutes": ["Green beans"] }
+    ]
+  },
+  "slides": [
+    {
+      "kicker": "Overview",
+      "title": "What You're Making",
+      "body": [
+        {
+          "type": "p",
+          "html": "A beginner-friendly weeknight chicken. Thin cutlets get a light lemon-pepper flour coating, brown fast in a hot pan, then go back into a buttery, garlicky lemon sauce."
+        },
+        { "type": "spacer" },
+        {
+          "type": "ul",
+          "items": [
+            "<strong>Mise en place</strong> — halve the chicken, mix the coating, mince garlic, juice the lemon, chop parsley",
+            "<strong>Coat</strong> the cutlets in lemon-pepper flour",
+            "<strong>Sear in batches</strong>, 3–4 min per side",
+            "<strong>Make the sauce</strong> with butter, garlic, and lemon",
+            "<strong>Coat + serve</strong> off the heat with parsley"
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Start your sides first.</strong> The chicken cooks in about 15 minutes, so get rice and a green vegetable going before you heat the pan."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 1",
+      "title": "Mise en Place",
+      "checkboxLabel": "Everything measured, prepped, and ready",
+      "measurements": [
+        { "item": "Chicken breasts", "qty": "2 large (12 oz each)", "alts": ["4 thin-sliced cutlets"] },
+        { "item": "All-purpose flour", "qty": "3 tbsp" },
+        { "item": "Lemon-pepper seasoning", "qty": "1 tbsp" },
+        { "item": "Canola or avocado oil", "qty": "2 tbsp, plus more" },
+        { "item": "Unsalted butter", "qty": "3 tbsp" },
+        { "item": "Garlic", "qty": "1 large clove, minced", "alts": ["Garlic paste"] },
+        { "item": "Lemon juice", "qty": "3 tbsp (1 lemon)" },
+        { "item": "Parsley", "qty": "chopped, for serving" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Pat the <strong>2 chicken breasts</strong> dry with paper towels.",
+            "Cut each breast <strong>in half horizontally</strong> to make 4 thin cutlets. Lay them on a large plate.",
+            "Mix <strong>3 tbsp flour</strong> and <strong>1 tbsp lemon pepper</strong> in a small bowl with a fork.",
+            "Mince the <strong>garlic</strong>, juice the lemon for <strong>3 tbsp</strong>, and chop the <strong>parsley</strong>.",
+            "Set out the <strong>oil and butter</strong>, a <strong>12-inch pan</strong>, <strong>tongs</strong>, and a <strong>clean plate</strong> for the cooked chicken."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Halving safely:</strong> Press the breast flat with your palm, keep your fingers up, and slice slowly with the knife parallel to the board."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 2",
+      "title": "Coat the Chicken",
+      "checkboxLabel": "Coat cutlets in lemon-pepper flour",
+      "measurements": [
+        { "item": "Chicken cutlets", "qty": "4" },
+        { "item": "Lemon-pepper flour", "qty": "all of it (~¼ cup)" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Sprinkle the <strong>flour mixture</strong> evenly over the chicken.",
+            "<strong>Turn</strong> the cutlets to coat all sides.",
+            "<strong>Pat</strong> the coating on so it sticks."
+          ]
+        }
+      ]
+    },
+    {
+      "kicker": "Step 3",
+      "title": "Sear in Batches",
+      "checkboxLabel": "Brown chicken, move to clean plate",
+      "measurements": [
+        { "item": "Canola or avocado oil", "qty": "2 tbsp, plus more" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Heat the <strong>12-inch pan</strong> over <strong>medium-high</strong>, then add <strong>2 tbsp oil</strong>.",
+            "Add the chicken in a <strong>single layer</strong>, working in batches.",
+            "Cook <strong>3–4 min per side</strong>, until browned and cooked through. Add more oil if the pan looks dry.",
+            "Move the chicken to the <strong>clean plate</strong>.",
+            "<strong>Drain and discard</strong> any oil left in the pan."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Oil smoking? Turn the heat down.</strong> Chicken is done when the thickest part reads <strong>165°F</strong>."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 4",
+      "title": "Make the Lemon Butter",
+      "checkboxLabel": "Butter + garlic, then lemon juice",
+      "measurements": [
+        { "item": "Unsalted butter", "qty": "3 tbsp" },
+        { "item": "Garlic", "qty": "1 large clove, minced", "alts": ["Garlic paste"] },
+        { "item": "Lemon juice", "qty": "3 tbsp" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Lower the heat to <strong>medium-low</strong>.",
+            "Add the <strong>butter and garlic</strong>. Stir <strong>30 sec–1 min</strong>, until the garlic just starts to color.",
+            "Add the <strong>lemon juice</strong>. Stand back, it may splatter.",
+            "Cook <strong>30 sec</strong> more, until slightly reduced."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Have the lemon juice in reach.</strong> Garlic goes from golden to bitter fast, and the juice stops it from browning further."
+        }
+      ]
+    },
+    {
+      "kicker": "Step 5",
+      "title": "Coat + Serve",
+      "checkboxLabel": "Chicken sauced, parsley on, served hot",
+      "measurements": [
+        { "item": "Parsley", "qty": "chopped, to finish" }
+      ],
+      "body": [
+        {
+          "type": "ul",
+          "items": [
+            "Take the pan <strong>off the heat</strong>.",
+            "Return the chicken and <strong>turn to coat</strong> in the sauce.",
+            "Top with <strong>parsley</strong> and serve hot, with every last drop of sauce spooned over.",
+            "Good with <strong>rice</strong> and <strong>roasted broccoli</strong> or <strong>sautéed green beans</strong>."
+          ]
+        },
+        {
+          "type": "callout",
+          "html": "<strong>Leftovers:</strong> Refrigerate in a sealed container for up to 3 days."
+        }
+      ]
+    }
+  ]
+}
