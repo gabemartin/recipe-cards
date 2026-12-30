@@ -2074,51 +2074,52 @@ ${renderPrintRecipe(recipe)}
       return cleanText(lines.join("\\n"));
     }
 
-    function shouldPreferLegacyCopy(){
-      const ua = navigator.userAgent || "";
-      const isIOS = /iPad|iPhone|iPod/.test(ua);
-      const isTouchMac = navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
-      return isIOS || isTouchMac;
-    }
-
+    // Used on plain-HTTP pages (LAN dev server), where navigator.clipboard is unavailable.
+    // iOS Safari returns true from execCommand("copy") even when nothing was selected, so
+    // write the text in the copy event and only trust the result if that handler ran.
     function legacyCopyText(text){
       const textarea = document.createElement("textarea");
       const previousFocus = document.activeElement;
-      const preferIOSSelection = shouldPreferLegacyCopy();
+      // Elements outside an open modal dialog are inert and can't be focused or selected.
+      const host = previousFocus?.closest?.("dialog[open]")
+        || document.querySelector("dialog[open]")
+        || document.body;
 
       textarea.value = text;
+      textarea.readOnly = true; // keeps the iOS keyboard closed
       textarea.style.position = "fixed";
       textarea.style.left = "-9999px";
       textarea.style.top = "0";
       textarea.style.opacity = "0";
       textarea.style.fontSize = "16px";
-      textarea.style.pointerEvents = "none";
       textarea.setAttribute("aria-hidden", "true");
 
-      document.body.appendChild(textarea);
-      if (preferIOSSelection) {
-        const range = document.createRange();
-        range.selectNodeContents(textarea);
+      host.appendChild(textarea);
+      textarea.focus({ preventScroll: true });
+      textarea.setSelectionRange(0, textarea.value.length);
 
-        const selection = window.getSelection();
-        selection.removeAllRanges();
-        selection.addRange(range);
-        textarea.setSelectionRange(0, 999999);
-      } else {
-        textarea.focus();
-        textarea.select();
-        textarea.setSelectionRange(0, textarea.value.length);
-      }
+      let wrote = false;
+      const onCopy = (e) => {
+        if (!e.clipboardData) return;
+        e.clipboardData.setData("text/plain", text);
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        wrote = true;
+      };
 
       let copied = false;
+      document.addEventListener("copy", onCopy, true);
       try{
         copied = document.execCommand("copy");
-      }catch(e){}
+      }catch(e){
+      }finally{
+        document.removeEventListener("copy", onCopy, true);
+      }
 
       window.getSelection()?.removeAllRanges();
       textarea.remove();
-      if (previousFocus?.focus) previousFocus.focus();
-      if (!copied) throw new Error("Copy failed");
+      previousFocus?.focus?.({ preventScroll: true });
+      if (!copied || !wrote) throw new Error("Copy failed");
     }
 
     async function copyText(text){
